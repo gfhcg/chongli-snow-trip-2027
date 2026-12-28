@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#152d40">
+  <title>崇礼滑雪之旅 · 2027</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav-inner">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">△</span><span>雪途手记<small>SNOW TRIP</small></span></a>
+      <nav aria-label="页面导航"><a href="#ski">雪场图鉴</a><a href="#route">行程安排</a><a href="#budget">预算测算</a><a href="#stay">住宿选择</a><a href="#packing">出行准备</a><a href="#decision">决策依据</a></nav>
+      <span class="nav-date"><i></i> 2027 元旦出行</span>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="eyebrow light"><span class="line"></span> CHONGLI · HEBEI</div>
+        <h1 id="hero-title">崇礼滑雪之旅</h1>
+        <p class="hero-sub">奔赴雪山，在冬日里滑行两天。</p>
+        <div class="hero-tags"><span>◷ &nbsp; 01.02 — 01.03</span><span>⌖ &nbsp; 河北 · 张家口</span><span>↗ &nbsp; 自驾出行</span></div>
+        <a class="hero-button" href="#route">查看旅行计划 <b>↘</b></a>
+      </div>
+      <div class="art-credit">WINTER FIELD NOTES / 2027</div>
+    </section>
+    <div class="content">
+      <section class="stats" aria-label="旅行概览">
+        <div><span class="stat-icon">◷</span><span><small>旅行时长</small><strong>2 <em>天 1 晚</em></strong></span></div>
+        <div><span class="stat-icon">⌖</span><span><small>单程参考</small><strong>186 <em>公里</em></strong></span></div>
+        <div><span class="stat-icon">↗</span><span><small>预计车程</small><strong>2 <em>小时 11 分</em></strong></span></div>
+        <div><span class="stat-icon">¥</span><span><small>人均目标</small><strong>2,000 <em>元</em></strong></span></div>
+      </section>
+      <div class="section-heading" id="ski"><div><div class="eyebrow">00 / SKI RESORT</div><h2>先看看太舞雪场</h2></div><span class="muted">点击图片放大</span></div>
+      <section class="ski-gallery" aria-label="太舞雪场图片与雪道图">
+        <button class="ski-photo photo-tile" data-photo="assets/taiwu-village.webp" data-title="太舞滑雪小镇雪景" data-source="https://www.ecosign.com/cn/projects/thaiwoo-resort">
+          <img src="assets/taiwu-village.webp" alt="太舞滑雪小镇与雪道冬季全景">
+          <span>太舞小镇雪景 <small>雪场与度假村</small></span>
+        </button>
+        <button class="photo-tile" data-photo="assets/taiwu-lift.webp" data-title="太舞缆车区域" data-source="https://www.ecosign.com/cn/projects/thaiwoo-resort">
+          <img src="assets/taiwu-lift.webp" alt="太舞缆车区域图片" loading="lazy">
+          <span>缆车区域 <small>雪场参考图</small></span>
+        </button>
+        <button class="photo-tile map-tile" data-photo="assets/taiwu-map.jpg" data-title="太舞雪道地图" data-source="https://66ski.com/pages/guides/taiwuguide.html" data-map="true">
+          <img src="assets/taiwu-map.jpg" alt="太舞雪道地图，包含雪道难度与索道图例" loading="lazy">
+          <span>雪道地图 <small>点击查看大图</small></span>
+        </button>
+      </section>
+      <p class="gallery-note">雪道图为历史参考版本，开放情况请以当天雪场公告为准。图片来源可在大图中查看。</p>
+      <div class="section-heading" id="route"><div><div class="eyebrow">01 / ITINERARY</div><h2>旅行时间线</h2></div><span class="muted">建议安排 · 时间可调整</span></div>
+      <div class="days">
+        <article class="panel day"><div class="day-head"><span class="day-badge">DAY 01</span><strong>1 月 2 日 · 周六</strong></div><div id="day1" class="timeline"></div></article>
+        <article class="panel day"><div class="day-head"><span class="day-badge second">DAY 02</span><strong>1 月 3 日 · 周日</strong></div><div id="day2" class="timeline"></div></article>
+      </div>
+      <div class="section-heading" id="budget"><div><div class="eyebrow">02 / BUDGET</div><h2>费用测算</h2></div><span class="muted">人民币 · 预估</span></div>
+      <section class="panel budget-panel">
+        <div class="budget-controls">
+          <label>同行人数 <span class="stepper"><button id="minus" aria-label="减少人数">−</button><output id="people">4</output><button id="plus" aria-label="增加人数">+</button></span></label>
+          <label>每间入住人数 <select id="occupancy"><option value="1">1 人</option><option value="2" selected>2 人</option><option value="3">3 人</option><option value="4">4 人</option></select></label>
+          <label>餐饮 / 人 <span class="input-wrap">¥ <input id="food" type="number" min="0" max="10000" value="300"></span></label>
+          <label>雪具 / 人 <span class="input-wrap">¥ <input id="gear" type="number" min="0" max="10000" value="225"></span></label>
+          <label>两天雪票 / 人 <span class="input-wrap">¥ <input id="ticket" type="number" min="0" max="10000" value="1050"></span></label>
+          <label>丰田格瑞维亚租金 / 车 <span class="input-wrap">¥ <input id="car" type="number" min="0" max="100000" value="913"></span></label>
+          <label>车辆保险 / 车（另计） <span class="input-wrap">¥ <input id="insurance" type="number" min="0" max="100000" value="0"></span></label>
+          <label>油费 / 车 <span class="input-wrap">¥ <input id="fuel" type="number" min="0" max="100000" value="500"></span></label>
+          <label>往返高速费 / 车 <span class="input-wrap">¥ <input id="toll" type="number" min="0" max="100000" value="184"></span></label>
+          <label class="check-label"><input id="hotspring" type="checkbox"> 另计温泉（158 元 / 人）</label>
+        </div>
+        <div class="budget-result"><small>预计人均花费</small><div class="amount" id="amount" aria-live="polite"></div><div id="status" class="status"></div><div class="bar" id="bar"></div><div id="breakdown" class="breakdown"></div><p id="total" class="muted"></p><small>按一辆车、每间每晚报价测算。913 元租金不含保险，填入保费后计入预算。教练、停车等费用另计。</small></div>
+      </section>
+      <div class="section-heading" id="stay"><div><div class="eyebrow">03 / STAY</div><h2>住宿备选</h2></div><span class="muted">选择酒店以更新预算</span></div>
+      <div id="hotels" class="hotels"></div>
+      <label class="custom-price">所选酒店每间每晚报价 ¥ <input id="custom-price" type="number" min="0" max="100000" placeholder="填写报价"></label>
+      <div class="section-heading" id="packing"><div><div class="eyebrow">04 / CHECKLIST</div><h2>出行准备</h2></div><span id="progress" class="muted"></span></div>
+      <div class="prep-grid">
+        <section class="panel packing">
+          <h3>01 · 随身物品</h3>
+          <p class="prep-hint">按个人需要准备，滑雪装备可租赁。</p>
+          <div id="checks" class="checks"></div>
+          <div class="rental-note"><strong>可租赁装备</strong><p>滑雪服、雪裤、头盔、雪镜、雪板。雪鞋、雪杖及手套是否可租，请与租赁方确认。</p></div>
+        </section>
+        <section class="panel packing">
+          <h3>02 · 提前预订与确认</h3>
+          <p class="prep-hint">按日期确认，完成一项勾选一项。</p>
+          <div id="bookings"></div>
+        </section>
+      </div>
+      <button id="reset" class="text-button">重置出行准备清单</button>
+      <div class="section-heading"><div><div class="eyebrow">05 / FIELD NOTES</div><h2>吃什么与注意事项</h2></div></div>
+      <div id="restaurants" class="restaurants"></div>
+      <p class="gallery-note">菜品参考图来自其他制作记录，晓麦穗图片为店内空间。出发前核对门店位置与营业时间。</p>
+      <div class="notes"><article class="panel"><h3>出发前确认</h3><p>雪票核对实名、日期、全区域范围及退改规则；优先选择可验证的正规渠道。</p><p>确认雪场开放雪道、天气与高速路况。新手建议预留教练费用并从初级道开始。</p><small>温泉参考：雪麓居酒店二楼壹池汤泉前台；成人票 158 元为原计划报价，需确认。</small></article></div>
+      <div class="section-heading" id="decision"><div><div class="eyebrow">06 / DECISIONS</div><h2>决策依据</h2></div><span class="muted">为什么这样选</span></div>
+      <section class="decision-grid" aria-label="雪场与车辆选择理由">
+        <article class="panel decision-card">
+          <button class="decision-image" data-photo="assets/taiwu-village.webp" data-title="太舞滑雪小镇雪景" data-source="https://www.ecosign.com/cn/projects/thaiwoo-resort"><img src="assets/taiwu-village.webp" alt="太舞滑雪小镇冬季全景" loading="lazy"></button>
+          <div class="decision-body">
+            <span class="decision-tag">雪场选择</span><h3>太舞滑雪小镇</h3>
+            <p>适合把滑雪和休闲安排在同一趟旅行里。小镇有山地度假风情，餐饮、酒吧、电影院和温泉等配套丰富，也有亲子活动可选。</p>
+            <ul><li>初学者可从初级区域开始，按水平选择雪道。</li><li>山地景观与北美部分滑雪地区纬度相近，冬季氛围浓厚。</li><li>具体营业时间、温泉权益及雪道开放情况以现场公告为准。</li></ul>
+            <a href="https://www.thaiwoo.com/index.php/" target="_blank" rel="noopener noreferrer">查看太舞官网 ↗</a>
+          </div>
+        </article>
+        <article class="panel decision-card">
+          <button class="decision-image" data-photo="assets/granvia-0.jpg" data-title="丰田格瑞维亚外观参考" data-source="https://price.pcauto.com.cn/pk/photo/m136699.html"><img src="assets/granvia-0.jpg" alt="丰田格瑞维亚黑色车型外观参考" loading="lazy"></button>
+          <div class="decision-body">
+            <span class="decision-tag">租车选择</span><h3>丰田格瑞维亚</h3>
+            <div class="car-facts"><span>租金 ¥913</span><span>保险另计</span><span>油电混动</span></div>
+            <p>综合考虑自驾便利性、乘坐空间和行李需求，选择可加油出行的格瑞维亚。该车型常见版本采用 2.5L 油电混动系统，无需外接充电。</p>
+            <ul><li>元旦期间租车价格较高，原先比较的方案预计相差几百元。</li><li>油费、高速费和车辆保险另行计入预算。</li><li>实际车辆颜色、年款与座位布局以租车订单为准。</li></ul>
+            <div class="car-thumbs">
+              <button data-photo="assets/granvia.jpg" data-title="格瑞维亚正面参考" data-source="https://price.pcauto.com.cn/pk/photo/m136699.html"><img src="assets/granvia.jpg" alt="格瑞维亚正面"></button>
+              <button data-photo="assets/granvia-1.jpg" data-title="格瑞维亚侧面参考" data-source="https://price.pcauto.com.cn/pk/photo/m136699.html"><img src="assets/granvia-1.jpg" alt="格瑞维亚侧面"></button>
+              <button data-photo="assets/granvia-2.jpg" data-title="格瑞维亚尾部参考" data-source="https://price.pcauto.com.cn/pk/photo/m136699.html"><img src="assets/granvia-2.jpg" alt="格瑞维亚尾部"></button>
+              <a href="https://price.pcauto.com.cn/pk/photo/m136699.html" target="_blank" rel="noopener noreferrer">车型图片来源 ↗</a>
+            </div>
+          </div>
+        </article>
+      </section>
+      <footer>雪途手记 · 2027 冬季旅行计划 <span>价格为估算，实际以预订页面为准。</span></footer>
+    </div>
+  </main>
+  <dialog id="photo-viewer" aria-labelledby="photo-title">
+    <div class="viewer-head"><strong id="photo-title"></strong><div><button id="zoom-photo" type="button">放大</button><button id="close-photo" type="button" aria-label="关闭图片">关闭 ×</button></div></div>
+    <div class="viewer-scroll" id="viewer-scroll"><img id="viewer-image" alt=""></div>
+    <div class="viewer-foot"><a id="photo-source" target="_blank" rel="noopener noreferrer">查看图片来源 ↗</a></div>
+  </dialog>
+</body>
+</html>
